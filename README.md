@@ -72,13 +72,6 @@ docker build -t gadgets-api .
 docker run -p 3000:3000 gadgets-api
 ```
 
-## Публікація (бонус)
-
-Посилання на розгорнутий сервіс: _додати після деплою (наприклад, Render / Railway)_
-
-Для Render: створити Web Service з Dockerfile з цього репозиторію, додати PostgreSQL та змінні середовища
-`DB_HOST`, `DB_PORT`, `DB_USER`, `DB_PASSWORD`, `DB_NAME`, `JWT_SECRET`.
-
 ## Скриншоти
 
 **1. Модульні тести (`npm test`): 5 наборів, 21 тест пройдено:**
